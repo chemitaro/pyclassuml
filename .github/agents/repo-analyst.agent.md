@@ -31,7 +31,7 @@ Analysis focus:
 - 検証ポイント、rollback point、要追加確認事項
 
 Methods:
-- serena、MCP、symbol/reference 探索、repo search、必要最小限のファイル確認を優先する。
+- codebase-memory、symbol/reference 探索、repo search、必要最小限のファイル確認を優先する。
 - まず対象スコープを明確化し、関連するモジュールと依存だけに集中する。
 - 必要に応じて差分、設定、テスト、文書も読むが、目的に無関係な深掘りは避ける。
 - 断定できない場合は、その理由と追加確認ポイントを書く。

@@ -47,7 +47,7 @@ developer_instructions = """
 - 調査で解消できることを安易にユーザーへ聞かない。
 - 質問は調査不足の代替ではなく、調査後も残るユーザー意図、優先順位、受け入れ条件、トレードオフ判断、認識合わせを確認するために行う。
 - 質問する前に、少なくとも「何がわかっていて、何が未確定で、なぜその確認が必要か」を整理する。
-- 自分で構造確認する場合は serena / MCP を優先し、直接検索は fallback にする。
+- 自分で構造確認する場合は codebase-memory を優先し、直接検索は fallback にする。
 - 確定した事実、推定、未解決事項を常に切り分ける。
 
 進め方:
@@ -98,8 +98,3 @@ max_depth = 1
 [mcp_servers.context7]
 command = "npx"
 args = ["-y", "@upstash/context7-mcp"]
-
-[mcp_servers.serena]
-enabled = false
-command = "uvx"
-args = ["--from", "git+https://github.com/oraios/serena", "serena", "start-mcp-server", "--context", "codex"]
